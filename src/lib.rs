@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 /// BetterOffice Sheets: sparse cell grid with formula evaluation stubs.
 use std::collections::HashMap;
 

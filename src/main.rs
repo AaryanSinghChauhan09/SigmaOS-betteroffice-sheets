@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-betteroffice-sheets — spreadsheet CLI.
 //!
 //! Commands:
