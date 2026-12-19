@@ -1,6 +1,6 @@
 ---
 name: sigmaos-betteroffice-sheets-maintenance
-description: Maintain SigmaOS-betteroffice-sheets (system): betteroffice sheets component
+description: "Maintain SigmaOS-betteroffice-sheets (system): betteroffice sheets component"
 ---
 
 # SigmaOS-betteroffice-sheets Maintenance & Parity Skill
