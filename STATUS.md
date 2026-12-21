@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** betteroffice sheets component
+- **Description:** BetterOffice Sheets: sparse cell grid with formula evaluation stubs
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-betteroffice-sheets` · Version `0.1.0` · Kind `-betteroffice-sheets` · Category `sigmaos`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

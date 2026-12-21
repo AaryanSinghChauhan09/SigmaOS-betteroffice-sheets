@@ -3,7 +3,7 @@ name = "SigmaOS-betteroffice-sheets"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "betteroffice sheets component"
+description = "BetterOffice Sheets: sparse cell grid with formula evaluation stubs"
 upstream = []
 
 [contract]
