@@ -7,7 +7,7 @@ description = "BetterOffice Sheets: sparse cell grid with formula evaluation stu
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["betteroffice-sheets", "sigmaos-betteroffice-sheets"]
 depends_on = []
 
 [maturity]
