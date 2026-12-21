@@ -4,7 +4,7 @@ betteroffice sheets component
 
 ## Overview
 
-`SigmaOS-betteroffice-sheets` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-betteroffice-sheets` — BetterOffice Sheets: sparse cell grid with formula evaluation stubs. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
