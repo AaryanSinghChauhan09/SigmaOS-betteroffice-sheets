@@ -2,5 +2,5 @@
 name = "betteroffice-sheets"
 version = "0.1.0"
 edition = "2021"
-description = "SigmaOS BetterOffice Sheets — web-based spreadsheet engine"
+description = "BetterOffice Sheets: sparse cell grid with formula evaluation stubs"
 license = "GPL-3.0-or-later"
