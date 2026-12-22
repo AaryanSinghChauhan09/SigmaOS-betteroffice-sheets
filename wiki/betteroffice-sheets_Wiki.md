@@ -6,7 +6,7 @@ betteroffice sheets component
 
 SigmaOS-betteroffice-sheets is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `betteroffice-sheets`, `sigmaos-betteroffice-sheets`
 
 **Depends on:** (none)
 
