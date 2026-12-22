@@ -1,6 +1,6 @@
 # SigmaOS-betteroffice-sheets
 
-- **Description:** betteroffice sheets component
+- **Description:** BetterOffice Sheets: sparse cell grid with formula evaluation stubs
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~473 non-empty LOC
 - **Tests:** `tests/` present
